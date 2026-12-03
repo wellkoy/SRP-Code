@@ -14,7 +14,7 @@ library(rempsyc)
 # Data Paths
 # 0--0--0--0--0//
 
-data_path  <- ""/path/to/ABCD_6.0/Data/"
+data_path  <- "/path/to/ABCD_6.0/Data/"
 gen_path   <- file.path(data_path, "abcd_general")
 mh_path    <- file.path(data_path, "Mental_Health")
 img_path   <- file.path(data_path, "Imaging", "Structural_MRI")
