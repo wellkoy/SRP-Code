@@ -96,7 +96,6 @@ SRP_Data <- SRP_Data %>%
                                         "$100,000 through $199,999", 
                                         "$200,000 and greater"), ordered=TRUE))
 
-
 # 0--0--0--0//
 # OCs Data
 # 0--0--0--0//
@@ -347,14 +346,6 @@ summary(ext_vol_model)
 
 
 
-
-
-
-
-
-
-
-
 #first tries
 #int_ernalizing_amyg_mod <- lm(internalizing_z ~ whole_Amyg_vol * OC_Total + Neglect_ACEs + Abuse_ACEs +
   #                              age + sex + demographics +
@@ -381,8 +372,6 @@ summary(ext_vol_model)
  #                               fam_income + whole_brain_vol + pds_score,
   #                            data = baseline_data)
 #summary(int_ernalizing_amyg_mod)
-
-
 
 
 
